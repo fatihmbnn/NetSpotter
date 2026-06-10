@@ -41,25 +41,6 @@ Terminali açıp projenin bulunduğu dizinde aracı `sudo` ile çalıştırın:
 sudo python main.py
 ```
 
----
-
-### Örnek Terminal Çıktısı
-
-```text
-====================================================================================================
- NetSpotter - Network Traffic Sniffer Started
- Listening for TCP, UDP, and ICMP packets...
- Asynchronous App & Domain resolution is ACTIVE.
- Press Ctrl+C to stop.
-====================================================================================================
-    TIME    | PROT | SOURCE                                        -> DESTINATION
-----------------------------------------------------------------------------------------------------
-[23:10:01] #0001 | TCP  | 192.168.1.108 (chrome.exe)                    -> google.com:443
-[23:10:01] #0002 | UDP  | 192.168.1.108 (spotify.exe)                   -> 104.21.35.42:5353
-[23:10:02] #0003 | ICMP | 192.168.1.108:T:8                             -> 8.8.8.8:C:0
-[23:10:03] #0004 | TCP  | ec2-52-26.compute.amazonaws.com:443           -> 192.168.1.108 (python.exe)
-```
-
 ## Teknik Detaylar (OSI Referansı)
 
 Kod içerisinde ilgili bloklarda yorum satırlarıyla da belirtildiği üzere:
